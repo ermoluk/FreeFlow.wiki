@@ -1,6 +1,7 @@
 Welcome to the FreeFlow Whitepaper!
 
 Table of contents:
+
 [1. Abstract](https://github.com/ermoluk/FreeFlow/wiki/1.-Abstract)
 
 [2. Introduction](https://github.com/ermoluk/FreeFlow/wiki/2.-Introduction)
